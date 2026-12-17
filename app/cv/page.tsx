@@ -34,12 +34,15 @@ export default function CVPage() {
                 </div>
                 <div>
                   <h3 className="font-medium text-[#34495E]">{t("cv.institution")}</h3>
-                  <p className="text-[#7F8C8D]">{t("profile.school")}</p>
                   <p className="text-[#7F8C8D]">{t("profile.group")}</p>
+                  <p className="text-[#7F8C8D]">{t("profile.school")}</p>
+                  <p className="text-[#7F8C8D]">{t("profile.university")}</p>
                 </div>
                 <div>
                   <h3 className="font-medium text-[#34495E]">{t("cv.email")}</h3>
-                  <p className="text-[#7F8C8D]">{t("contact.email.value")}</p>
+                  <a href={`mailto:${t("contact.email.value")}`} className="text-[#7F8C8D] hover:underline">
+                    {t("contact.email.value")}
+                  </a>
                 </div>
               </CardContent>
             </Card>
@@ -54,6 +57,10 @@ export default function CVPage() {
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <div>
+                    <h3 className="font-medium text-[#34495E]">{t("profile.university")}</h3>
+                    <p className="text-[#7F8C8D]">{t("profile.position")} · {t("profile.school")}</p>
+                  </div>
+                  <div>
                     <h3 className="font-medium text-[#34495E]">{t("education.1.period")} {t("education.1.school")}</h3>
                     <p className="text-[#7F8C8D]">{t("education.1.degree")} | {t("education.1.gpa")}</p>
                     <p className="text-[#34495E] mt-1">{t("education.1.courses")}</p>
@@ -63,11 +70,6 @@ export default function CVPage() {
                     <h3 className="font-medium text-[#34495E]">{t("education.2.period")} {t("education.2.school")}</h3>
                     <p className="text-[#7F8C8D]">{t("education.2.degree")} | {t("education.2.gpa")}</p>
                     <p className="text-[#34495E] mt-1">{t("education.2.courses")}</p>
-                  </div>
-                  <div>
-                    <h3 className="font-medium text-[#34495E]">{t("education.3.period")} {t("education.3.school")}</h3>
-                    <p className="text-[#7F8C8D]">{t("education.3.degree")}</p>
-                    <p className="text-[#34495E] mt-1">{t("education.3.courses")}</p>
                   </div>
                 </CardContent>
               </Card>
@@ -223,7 +225,7 @@ export default function CVPage() {
         <div className="mt-8 text-center">
           <p className="text-[#7F8C8D]">
             {language === "zh" ? "如需更多信息，请" : "For more information, please "}
-            <Link href="#contact" className="text-[#E67E22] hover:underline">
+            <Link href="/#contact" className="text-[#E67E22] hover:underline">
               {t("cv.contact")}
             </Link>
             {language === "zh" ? "。" : "."}

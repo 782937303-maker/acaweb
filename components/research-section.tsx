@@ -49,11 +49,11 @@ export default function ResearchSection() {
       <h2 className="text-3xl font-bold text-[#2C3E50] dark:text-white mb-8">{t("research.title")}</h2>
 
       <div className="mb-8">
-        <Tabs defaultValue="overview" className="w-full">
+        <Tabs defaultValue="projects" className="w-full">
           <TabsList className="grid grid-cols-3 md:grid-cols-3 mb-8">
+            <TabsTrigger value="projects">{t("research.projects")}</TabsTrigger>
             <TabsTrigger value="overview">{t("research.overview")}</TabsTrigger>
             <TabsTrigger value="timeline">{t("research.timeline")}</TabsTrigger>
-            <TabsTrigger value="projects">{t("research.projects")}</TabsTrigger>
             {/* <TabsTrigger value="collaborations">{t("research.collaborations")}</TabsTrigger> */}
             {/* <TabsTrigger value="funding">{t("research.funding")}</TabsTrigger> */}
             {/* <TabsTrigger value="impact">{t("research.impact")}</TabsTrigger> */}
@@ -181,42 +181,14 @@ export default function ResearchSection() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <Card>
                 <CardHeader>
-                  <CardTitle className="text-[#2C3E50]">{t("research.experience.1.title")}</CardTitle>
-                  <CardDescription className="text-[#7F8C8D]">{t("research.experience.1.duration")}</CardDescription>
+                  <CardTitle className="text-[#2C3E50]">Paper 1</CardTitle>
                 </CardHeader>
-                <CardContent>
-                  <p className="text-[#34495E]">{t("research.experience.1.focus")}</p>
-                </CardContent>
               </Card>
 
               <Card>
                 <CardHeader>
-                  <CardTitle className="text-[#2C3E50]">{t("research.experience.2.title")}</CardTitle>
-                  <CardDescription className="text-[#7F8C8D]">{t("research.experience.2.duration")}</CardDescription>
+                  <CardTitle className="text-[#2C3E50]">PhD Thesis</CardTitle>
                 </CardHeader>
-                <CardContent>
-                  <p className="text-[#34495E]">{t("research.experience.2.focus")}</p>
-                </CardContent>
-              </Card>
-
-              <Card>
-                <CardHeader>
-                  <CardTitle className="text-[#2C3E50]">{t("research.experience.3.title")}</CardTitle>
-                  <CardDescription className="text-[#7F8C8D]">{t("research.experience.3.duration")}</CardDescription>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-[#34495E]">{t("research.experience.3.focus")}</p>
-                </CardContent>
-              </Card>
-
-              <Card>
-                <CardHeader>
-                  <CardTitle className="text-[#2C3E50]">{t("research.experience.4.title")}</CardTitle>
-                  <CardDescription className="text-[#7F8C8D]">{t("research.experience.4.duration")}</CardDescription>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-[#34495E]">{t("research.experience.4.focus")}</p>
-                </CardContent>
               </Card>
             </div>
           </TabsContent>

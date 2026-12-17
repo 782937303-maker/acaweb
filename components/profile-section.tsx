@@ -3,7 +3,7 @@
 import Image from "next/image"
 import { useLanguage } from "./language-provider"
 import { Mail, Github, Linkedin, BookOpen } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import { Button, buttonVariants } from "@/components/ui/button"
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs"
 
 export default function ProfileSection() {
@@ -25,13 +25,19 @@ export default function ProfileSection() {
           </div>
           <h1 className="text-3xl font-bold text-[#2C3E50] dark:text-white">{t("profile.name")}</h1>
           <p className="text-[#7F8C8D] dark:text-gray-400">{t("profile.position")}</p>
-          <p className="text-[#7F8C8D] dark:text-gray-400">
-            {t("profile.group")} | {t("profile.school")}
-          </p>
+          <div className="text-center text-[#7F8C8D] dark:text-gray-400 md:text-left">
+            <p>{t("profile.group")}</p>
+            <p>{t("profile.school")}</p>
+            <p>{t("profile.university")}</p>
+          </div>
           <div className="flex space-x-3 mt-4">
-            <Button variant="outline" size="icon" aria-label="Email">
+            <a
+              href={`mailto:${t("contact.email.value")}`}
+              className={buttonVariants({ variant: "outline", size: "icon" })}
+              aria-label={t("contact.email")}
+            >
               <Mail className="h-4 w-4" />
-            </Button>
+            </a>
             <Button variant="outline" size="icon" aria-label="GitHub">
               <Github className="h-4 w-4" />
             </Button>
@@ -67,11 +73,6 @@ export default function ProfileSection() {
                   <h3 className="font-medium text-[#34495E]">{t("education.2.period")} {t("education.2.school")}</h3>
                   <p className="text-[#7F8C8D]">{t("education.2.degree")} | {t("education.2.gpa")}</p>
                   <p className="text-[#34495E] mt-1">{t("education.2.courses")}</p>
-                </div>
-                <div>
-                  <h3 className="font-medium text-[#34495E]">{t("education.3.period")} {t("education.3.school")}</h3>
-                  <p className="text-[#7F8C8D]">{t("education.3.degree")}</p>
-                  <p className="text-[#34495E] mt-1">{t("education.3.courses")}</p>
                 </div>
               </div>
             </TabsContent>
