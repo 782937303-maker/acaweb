@@ -128,16 +128,6 @@ export default function CVPage() {
                     <p className="text-[#7F8C8D]">{t("research.supervision.summary")}</p>
                   </div>
                   <div>
-                    <h3 className="font-medium text-[#34495E]">{t("research.experience.4.title")}</h3>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "持续时间：" : "Duration: "}{t("research.experience.4.duration")}</p>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "研究重点：" : "Research Focus: "}{t("research.experience.4.focus")}</p>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "作为研究员的职责：" : "Responsibilities as Researcher:"}</p>
-                    <ul className="list-disc list-inside mt-2 text-[#34495E]">
-                      <li>{t("research.experience.4.responsibilities")}</li>
-                    </ul>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "成果：" : "Outputs: "}{t("research.experience.4.outputs")}</p>
-                  </div>
-                  <div>
                     <h3 className="font-medium text-[#34495E]">{t("research.experience.5.title")}</h3>
                     <p className="text-[#7F8C8D]">{language === "zh" ? "持续时间：" : "Duration: "}{t("research.experience.5.duration")}</p>
                     <p className="text-[#7F8C8D]">{t("research.experience.5.supervisor")}</p>

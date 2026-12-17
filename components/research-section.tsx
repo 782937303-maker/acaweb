@@ -117,17 +117,6 @@ export default function ResearchSection() {
               <div className="relative">
                 <div className="absolute -left-10 top-0 w-6 h-6 rounded-full bg-[#E67E22]"></div>
                 <div className="mb-2">
-                  <span className="text-[#7F8C8D]">{t("research.experience.4.duration")}</span>
-                </div>
-                <h3 className="text-xl font-semibold text-[#2C3E50]">{t("research.experience.4.title")}</h3>
-                <p className="text-[#34495E] mt-2">{t("research.experience.4.focus")}</p>
-                <p className="text-[#34495E] mt-2">{t("research.experience.4.responsibilities")}</p>
-                <p className="text-[#34495E] mt-2">{t("research.experience.4.outputs")}</p>
-              </div>
-
-              <div className="relative">
-                <div className="absolute -left-10 top-0 w-6 h-6 rounded-full bg-[#E67E22]"></div>
-                <div className="mb-2">
                   <span className="text-[#7F8C8D]">{t("research.experience.5.duration")}</span>
                 </div>
                 <h3 className="text-xl font-semibold text-[#2C3E50]">{t("research.experience.5.title")}</h3>
