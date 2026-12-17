@@ -13,7 +13,7 @@ interface LanguageContextType {
 
 const academicProfile = {
   "profile.position": "PhD Student",
-  "profile.intro1": "My academic background is in international political economy and international business.",
+  "profile.intro": "My research interests are labour economics, international trade, and gender inequality.",
   "profile.group": "Department of Business Analytics and Applied Economics",
   "profile.school": "Queen Mary Business School",
   "profile.university": "Queen Mary University of London",
@@ -39,8 +39,6 @@ const translations = {
     "nav.contact": "联系",
     "profile.title": "个人简介",
     "profile.name": "莫雯茹",
-    "profile.intro2": "我的研究重点是全球贸易治理、劳动力市场和全球价值链中的性别不平等、商品市场波动以及可持续农业食品系统。",
-    "profile.intro3": "通过这个网站，我展示我的学术工作，并分享对当代经济和商业问题的批判性观点，特别关注结构性不平等和政策创新。",
     "research.title": "研究领域",
     "research.item1": "国际贸易与区域经济合作",
     "research.item2": "农业经济与产业组织",
@@ -251,8 +249,6 @@ const translations = {
     "nav.contact": "Contact",
     "profile.title": "Profile",
     "profile.name": "Wenru Mo",
-    "profile.intro2": "My research focuses on global trade governance, gender inequalities in labor markets and global value chains, commodity market volatility, and sustainable agri-food systems.",
-    "profile.intro3": "Through this website, I present my academic work and share critical perspectives on contemporary economic and business issues, with particular attention to structural inequalities and policy innovation.",
     "research.title": "Research Interests",
     "research.item1": "International Trade and Regional Economic Cooperation",
     "research.item2": "Agricultural Economics and Industrial Organization",

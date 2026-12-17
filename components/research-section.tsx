@@ -181,13 +181,19 @@ export default function ResearchSection() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <Card>
                 <CardHeader>
-                  <CardTitle className="text-[#2C3E50]">Paper 1</CardTitle>
+                  <CardDescription>Working Paper</CardDescription>
+                  <CardTitle className="text-[#2C3E50]">
+                    Gender Wage Gaps in China’s High-Tech Manufacturing: Industry, Firm and Occupational Differences
+                  </CardTitle>
                 </CardHeader>
               </Card>
 
               <Card>
                 <CardHeader>
-                  <CardTitle className="text-[#2C3E50]">PhD Thesis</CardTitle>
+                  <CardDescription>PhD Thesis</CardDescription>
+                  <CardTitle className="text-[#2C3E50]">
+                    Gender Wage Inequality in China’s High-Tech Industries: Industry Heterogeneity, Technological Change and Trade Exposure
+                  </CardTitle>
                 </CardHeader>
               </Card>
             </div>
