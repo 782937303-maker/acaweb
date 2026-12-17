@@ -99,34 +99,19 @@ export default function ResearchSection() {
               <div className="relative">
                 <div className="absolute -left-10 top-0 w-6 h-6 rounded-full bg-[#E67E22]"></div>
                 <div className="mb-2">
-                  <span className="text-[#7F8C8D]">{t("research.experience.1.duration")}</span>
+                  <span className="text-[#7F8C8D]">{t("research.paper1.status")}</span>
                 </div>
-                <h3 className="text-xl font-semibold text-[#2C3E50]">{t("research.experience.1.title")}</h3>
-                <p className="text-[#34495E] mt-2">{t("research.experience.1.focus")}</p>
-                <p className="text-[#34495E] mt-2">{t("research.experience.1.responsibilities")}</p>
-                <p className="text-[#34495E] mt-2">{t("research.experience.1.findings")}</p>
+                <h3 className="text-xl font-semibold text-[#2C3E50]">{t("research.paper1.title")}</h3>
+                <p className="text-[#34495E] mt-2">{t("research.paper1.summary")}</p>
               </div>
 
               <div className="relative">
                 <div className="absolute -left-10 top-0 w-6 h-6 rounded-full bg-[#E67E22]"></div>
                 <div className="mb-2">
-                  <span className="text-[#7F8C8D]">{t("research.experience.2.duration")}</span>
+                  <span className="text-[#7F8C8D]">{t("research.supervision.period")}</span>
                 </div>
-                <h3 className="text-xl font-semibold text-[#2C3E50]">{t("research.experience.2.title")}</h3>
-                <p className="text-[#34495E] mt-2">{t("research.experience.2.focus")}</p>
-                <p className="text-[#34495E] mt-2">{t("research.experience.2.responsibilities")}</p>
-                <p className="text-[#34495E] mt-2">{t("research.experience.2.findings")}</p>
-              </div>
-
-              <div className="relative">
-                <div className="absolute -left-10 top-0 w-6 h-6 rounded-full bg-[#E67E22]"></div>
-                <div className="mb-2">
-                  <span className="text-[#7F8C8D]">{t("research.experience.3.duration")}</span>
-                </div>
-                <h3 className="text-xl font-semibold text-[#2C3E50]">{t("research.experience.3.title")}</h3>
-                <p className="text-[#34495E] mt-2">{t("research.experience.3.focus")}</p>
-                <p className="text-[#34495E] mt-2">{t("research.experience.3.responsibilities")}</p>
-                <p className="text-[#34495E] mt-2">{t("research.experience.3.findings")}</p>
+                <h3 className="text-xl font-semibold text-[#2C3E50]">{t("research.supervision.title")}</h3>
+                <p className="text-[#34495E] mt-2">{t("research.supervision.summary")}</p>
               </div>
 
               <div className="relative">
@@ -182,9 +167,7 @@ export default function ResearchSection() {
               <Card>
                 <CardHeader>
                   <CardDescription>Working Paper</CardDescription>
-                  <CardTitle className="text-[#2C3E50]">
-                    Gender Wage Gaps in China’s High-Tech Manufacturing: Industry, Firm and Occupational Differences
-                  </CardTitle>
+                  <CardTitle className="text-[#2C3E50]">{t("research.paper1.title")}</CardTitle>
                 </CardHeader>
               </Card>
 

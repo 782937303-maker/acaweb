@@ -83,6 +83,7 @@ export default function CVPage() {
                   <div>
                     <h3 className="font-medium text-[#34495E]">{t("work.experience.1.period")} {t("work.experience.1.institution")} {t("work.experience.1.location")}</h3>
                     <p className="text-[#7F8C8D]">{t("work.experience.1.qualifications")}</p>
+                    <p className="text-[#7F8C8D]">{t("work.experience.1.certification")}</p>
                     <ul className="list-disc list-inside mt-2 text-[#34495E]">
                       <li>{t("work.experience.1.details")}</li>
                     </ul>
@@ -111,25 +112,14 @@ export default function CVPage() {
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <div>
-                    <h3 className="font-medium text-[#34495E]">{t("research.experience.1.title")}</h3>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "持续时间：" : "Duration: "}{t("research.experience.1.duration")}</p>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "研究重点：" : "Research Focus: "}{t("research.experience.1.focus")}</p>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "作为导师的职责：" : "Responsibilities as Supervisor: "}{t("research.experience.1.responsibilities")}</p>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "主要发现：" : "Key Findings: "}{t("research.experience.1.findings")}</p>
+                    <h3 className="font-medium text-[#34495E]">{t("research.paper1.title")}</h3>
+                    <p className="text-[#7F8C8D]">{t("research.paper1.status")}</p>
+                    <p className="text-[#7F8C8D]">{t("research.paper1.summary")}</p>
                   </div>
                   <div>
-                    <h3 className="font-medium text-[#34495E]">{t("research.experience.2.title")}</h3>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "持续时间：" : "Duration: "}{t("research.experience.2.duration")}</p>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "研究重点：" : "Research Focus: "}{t("research.experience.2.focus")}</p>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "作为导师的职责：" : "Responsibilities as Supervisor: "}{t("research.experience.2.responsibilities")}</p>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "主要发现：" : "Key Findings: "}{t("research.experience.2.findings")}</p>
-                  </div>
-                  <div>
-                    <h3 className="font-medium text-[#34495E]">{t("research.experience.3.title")}</h3>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "持续时间：" : "Duration: "}{t("research.experience.3.duration")}</p>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "研究重点：" : "Research Focus: "}{t("research.experience.3.focus")}</p>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "作为导师的职责：" : "Responsibilities as Supervisor: "}{t("research.experience.3.responsibilities")}</p>
-                    <p className="text-[#7F8C8D]">{language === "zh" ? "主要发现：" : "Key Findings: "}{t("research.experience.3.findings")}</p>
+                    <h3 className="font-medium text-[#34495E]">{t("research.supervision.title")}</h3>
+                    <p className="text-[#7F8C8D]">{t("research.supervision.period")}</p>
+                    <p className="text-[#7F8C8D]">{t("research.supervision.summary")}</p>
                   </div>
                   <div>
                     <h3 className="font-medium text-[#34495E]">{t("research.experience.4.title")}</h3>
