@@ -51,7 +51,11 @@ export default function ProfileSection() {
         </div>
 
         <div className="md:col-span-2 space-y-6">
-          <p className="text-[#34495E] dark:text-gray-300 leading-relaxed">{t("profile.intro")}</p>
+          <div className="space-y-2 text-[#34495E] dark:text-gray-300 leading-relaxed">
+            <h2 className="text-xl font-semibold text-[#2C3E50] dark:text-white">{t("profile.title")}</h2>
+            <p>{t("profile.intro")}</p>
+            <p>{t("profile.thesis")}</p>
+          </div>
 
           <Tabs defaultValue="education" className="w-full mt-4">
             <TabsList>

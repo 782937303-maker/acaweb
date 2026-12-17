@@ -17,6 +17,12 @@ export default function CVPage() {
           <h1 className="text-3xl font-bold text-[#2C3E50]">{t("cv.title")}</h1>
         </div>
 
+        <section className="mb-8 max-w-3xl space-y-2 leading-relaxed text-[#34495E]">
+          <h2 className="text-xl font-semibold text-[#2C3E50]">{t("profile.title")}</h2>
+          <p>{t("profile.intro")}</p>
+          <p>{t("profile.thesis")}</p>
+        </section>
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="md:col-span-1">
             <Card>
@@ -187,25 +193,12 @@ export default function CVPage() {
                 </CardContent>
               </Card>
 
-              {/* Additional Information */}
               <Card>
                 <CardHeader>
-                  <CardTitle className="text-[#2C3E50]">{t("cv.additional_info")}</CardTitle>
+                  <CardTitle className="text-[#2C3E50]">{t("cv.languages")}</CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-4">
-                  <div>
-                    <h3 className="font-medium text-[#34495E]">{t("cv.languages")}</h3>
-                    <p className="text-[#7F8C8D]">{t("skills.languages")}</p>
-                  </div>
-                  <div>
-                    <h3 className="font-medium text-[#34495E]">{t("cv.technical_skills")}</h3>
-                    <ul className="list-disc list-inside mt-2 text-[#34495E]">
-                      <li>{t("skills.data_analysis")}</li>
-                      <li>{t("skills.statistical_modeling")}</li>
-                      <li>{t("skills.presentations")}</li>
-                      <li>{t("skills.research_platforms")}</li>
-                    </ul>
-                  </div>
+                <CardContent>
+                  <p className="text-[#7F8C8D]">{t("cv.languages.details")}</p>
                 </CardContent>
               </Card>
             </div>

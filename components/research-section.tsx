@@ -174,9 +174,7 @@ export default function ResearchSection() {
               <Card>
                 <CardHeader>
                   <CardDescription>PhD Thesis</CardDescription>
-                  <CardTitle className="text-[#2C3E50]">
-                    Gender Wage Inequality in China’s High-Tech Industries: Industry Heterogeneity, Technological Change and Trade Exposure
-                  </CardTitle>
+                  <CardTitle className="text-[#2C3E50]">{t("research.thesis.title")}</CardTitle>
                 </CardHeader>
               </Card>
             </div>
